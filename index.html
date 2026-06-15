@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Muhtaram Restaurant | Luxury Pakistani, Indian & Arabic Dining</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Indulge in five-star authentic Pakistani, Indian, and Arabic BBQ, Mandi, and Karahi at Al Muhtaram. Experience premium hospitality in a luxurious, modern setting.">
+    <meta name="keywords" content="Al Muhtaram, Luxury Restaurant, Pakistani Food, Indian Food, Arabic BBQ, Mandi, Biryani, Karahi, Fine Dining, Madinah, Zaitoon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Page Loader -->
+    <div class="loader" id="page-loader">
+        <div class="loader-content">
+            <!-- Islamic-inspired Modern Gold Geometric Logo Motif -->
+            <div class="loader-logo">
+                <svg viewBox="0 0 100 100" class="geometric-shape">
+                    <polygon points="50,5 63,35 95,35 69,55 79,88 50,68 21,88 31,55 5,35 37,35" fill="none" stroke="#D4AF37" stroke-width="2" />
+                    <polygon points="50,15 59,40 85,40 64,55 72,80 50,65 28,80 36,55 15,40 41,40" fill="none" stroke="#1F3A2E" stroke-width="1.5" />
+                    <circle cx="50" cy="50" r="10" fill="none" stroke="#D4AF37" stroke-width="1" />
+                </svg>
+            </div>
+            <h1 class="loader-text">AL MUHTARAM</h1>
+            <p class="loader-subtext">The Art of Luxury Dining</p>
+            <div class="loader-progress">
+                <div class="loader-progress-bar" id="loader-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#" class="brand-logo" id="brand-logo">
+                <img src="al muhtaram logo.jpeg" alt="Al Muhtaram Logo" class="header-logo-img">
+                <div class="logo-text-wrap">
+                    <span class="arabic-calligraphy">المحترم</span>
+                    <span class="logo-text">AL MUHTARAM</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#signature-dishes" class="nav-link">Menu</a></li>
+                    <li><a href="#signature-dishes" class="nav-link">Signature Dishes</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#reservation" class="nav-link">Reservations</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#reservation" class="btn btn-gold-outline header-cta">Book a Table</a>
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <span class="arabic-calligraphy">المحترم</span>
+            <button class="drawer-close" id="drawer-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="drawer-list">
+            <li><a href="#" class="drawer-link">Home</a></li>
+            <li><a href="#about" class="drawer-link">About</a></li>
+            <li><a href="#signature-dishes" class="drawer-link">Menu</a></li>
+            <li><a href="#signature-dishes" class="drawer-link">Signature Dishes</a></li>
+            <li><a href="#gallery" class="drawer-link">Gallery</a></li>
+            <li><a href="#reservation" class="drawer-link">Reservations</a></li>
+            <li><a href="#reviews" class="drawer-link">Reviews</a></li>
+            <li><a href="#contact" class="drawer-link">Contact</a></li>
+        </ul>
+        <div class="drawer-footer">
+            <a href="#reservation" class="btn btn-gold drawer-cta">Reserve a Table</a>
+        </div>
+    </div>
+
+    <!-- Full-Screen Luxury Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-video-wrapper">
+            <!-- Cinematic Background Video (Deactivated in favor of user image slideshow) -->
+            <!--
+            <video class="hero-video" autoplay loop muted playsinline id="hero-video">
+                <source src="https://player.vimeo.com/external/371433846.sd.mp4?s=236da2f3c054e54a9d7bb3d0774a3f4e3c3b0eb6&profile_id=165&oauth2_token_id=57447761" type="video/mp4">
+            </video>
+            -->
+            <!-- Dynamic 3D Flipping Slides -->
+            <div class="hero-slides" id="hero-slides"></div>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-container container">
+            <div class="hero-content">
+                <div class="hero-badge reveal-fade-up">
+                    <i class="fa-solid fa-star gold-star"></i>
+                    <span>A 5-Star Culinary Sanctuary</span>
+                    <i class="fa-solid fa-star gold-star"></i>
+                </div>
+                
+                <h1 class="hero-title reveal-fade-up">
+                    <span>Experience Authentic</span>
+                    <span class="highlight-gold">Flavors at Al Muhtaram</span>
+                    <span>Restaurant</span>
+                </h1>
+                
+                <p class="hero-subtitle reveal-fade-up">
+                    Premium Pakistani, Indian & Arabic Cuisine Crafted with Passion by World-Class Culinary Artisans.
+                </p>
+                
+                <div class="hero-buttons reveal-fade-up">
+                    <a href="#signature-dishes" class="btn btn-gold">Explore Menu</a>
+                    <a href="#reservation" class="btn btn-white-outline">Reserve a Table</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Particles Effect Canvas -->
+        <canvas id="hero-particles" class="particles-canvas"></canvas>
+
+        <a href="#about" class="scroll-down-indicator" aria-label="Scroll to content">
+            <span class="scroll-mouse">
+                <span class="scroll-wheel"></span>
+            </span>
+            <span class="scroll-label">Scroll to Discover</span>
+        </a>
+    </section>
+
+    <!-- Brand Story & Philosophy (About) Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Textual Story Card with Trust Pillars -->
+                <div class="about-text-card scroll-trigger-up">
+                    <div class="section-header">
+                        <span class="section-tag">Our Legacy</span>
+                        <h2 class="section-title">A Symphony of Spices & Hospitality</h2>
+                        <div class="gold-separator">
+                            <span></span><i class="fa-solid fa-gem"></i><span></span>
+                        </div>
+                    </div>
+                    
+                    <p class="story-desc">
+                        Inspired by the grand traditions of Arabic hospitality and the rich spice routes of Pakistan and India, <strong>Al Muhtaram Restaurant</strong> stands as a landmark of fine dining. We blend century-old culinary techniques with modern sensory artistry.
+                    </p>
+
+                    <!-- Trust Pillars -->
+                    <div class="about-pillars">
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i class="fa-solid fa-scroll"></i></div>
+                            <div class="pillar-content">
+                                <h3>Brand Story</h3>
+                                <p>A heritage of culinary excellence blending authentic Pakistani barbecue with classical Arabic hospitality.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i class="fa-solid fa-pepper-hot"></i></div>
+                            <div class="pillar-content">
+                                <h3>Authentic Cuisine</h3>
+                                <p>Ancestral recipes cooked strictly using firewood grills, traditional tandoors, and hand-ground spice blends.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i class="fa-solid fa-users"></i></div>
+                            <div class="pillar-content">
+                                <h3>Family-Friendly Environment</h3>
+                                <p>Immaculate luxury family cabins designed with classic privacy, comfort, and premium seating arrangements.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i class="fa-solid fa-leaf"></i></div>
+                            <div class="pillar-content">
+                                <h3>Fresh Ingredients</h3>
+                                <p>Farm-to-table organic herbs, custom spice grinds, and absolute premium grades of locally sourced meats.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <div class="pillar-content">
+                                <h3>Halal Certified Dining</h3>
+                                <p>100% Halal certified ingredients prepared under absolute moral standards and clinical hygiene.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="signature-block">
+                        <div class="sig-name">Executive Chef Al-Muhtaram</div>
+                        <div class="sig-title">Curator of Royal Taste</div>
+                    </div>
+                </div>
+
+                <!-- Graphic/Visual Card with Chef and Interior collage -->
+                <div class="about-visuals scroll-trigger-up">
+                    <div class="visual-wrapper">
+                        <!-- Main Chef Plating -->
+                        <div class="main-image-box hover-zoom-box">
+                            <img src="assets/images/chef.png" alt="Executive Chef plating a signature dish" class="about-img main-img">
+                            <div class="img-reveal-shine"></div>
+                        </div>
+                        <!-- Secondary floating Interior item -->
+                        <div class="floating-image-box hover-zoom-box floating-element-slow">
+                            <img src="assets/images/interior.png" alt="Al Muhtaram Luxury Restaurant interior dining room" class="about-img float-img">
+                            <div class="img-glow-halo"></div>
+                        </div>
+                        <!-- Islamic geometric gold wireframe backdrop -->
+                        <div class="geometric-backdrop">
+                            <svg viewBox="0 0 100 100" class="islamic-motif-svg">
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="#D4AF37" stroke-width="0.5" stroke-dasharray="1,3" />
+                                <rect x="20" y="20" width="60" height="60" fill="none" stroke="rgba(212,175,55,0.2)" stroke-width="0.5" transform="rotate(45 50 50)" />
+                                <rect x="20" y="20" width="60" height="60" fill="none" stroke="rgba(212,175,55,0.2)" stroke-width="0.5" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust-Building Metrics/Counters -->
+            <div class="counters-grid scroll-trigger-up">
+                <div class="counter-card">
+                    <div class="counter-icon-wrap"><i class="fa-solid fa-face-smile"></i></div>
+                    <div class="counter-number-container">
+                        <span class="counter-number" data-target="150000">0</span>
+                        <span class="counter-suffix">+</span>
+                    </div>
+                    <div class="counter-label">Happy Customers</div>
+                </div>
+                <div class="counter-card">
+                    <div class="counter-icon-wrap"><i class="fa-solid fa-utensils"></i></div>
+                    <div class="counter-number-container">
+                        <span class="counter-number" data-target="25">0</span>
+                        <span class="counter-suffix">+</span>
+                    </div>
+                    <div class="counter-label">Signature Dishes</div>
+                </div>
+                <div class="counter-card">
+                    <div class="counter-icon-wrap"><i class="fa-solid fa-award"></i></div>
+                    <div class="counter-number-container">
+                        <span class="counter-number" data-target="15">0</span>
+                        <span class="counter-suffix">+</span>
+                    </div>
+                    <div class="counter-label">Years of Excellence</div>
+                </div>
+                <div class="counter-card">
+                    <div class="counter-icon-wrap"><i class="fa-solid fa-users-rays"></i></div>
+                    <div class="counter-number-container">
+                        <span class="counter-number" data-target="1200">0</span>
+                        <span class="counter-suffix">+</span>
+                    </div>
+                    <div class="counter-label">Daily Visitors</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Signature Dishes Section -->
+    <section class="signature-section" id="signature-dishes">
+        <div class="container">
+            <div class="section-header center scroll-trigger-up">
+                <span class="section-tag">Chef's Masterpieces</span>
+                <h2 class="section-title">The Signature Menu</h2>
+                <div class="gold-separator">
+                    <span></span><i class="fa-solid fa-gem"></i><span></span>
+                </div>
+                <p class="section-subtitle">
+                    Select from our carefully curated signature categories, crafted using premium ingredients and heritage cooking styles.
+                </p>
+            </div>
+
+            <!-- Interactive Filters -->
+            <div class="menu-filters scroll-trigger-up">
+                <button class="filter-btn active" data-category="all">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>All Creations</span>
+                </button>
+                <button class="filter-btn" data-category="biryani">
+                    <i class="fa-solid fa-bowl-rice"></i>
+                    <span>Biryani</span>
+                </button>
+                <button class="filter-btn" data-category="pulao">
+                    <i class="fa-solid fa-mortar-pestle"></i>
+                    <span>Pulao</span>
+                </button>
+                <button class="filter-btn" data-category="karahi">
+                    <i class="fa-solid fa-fire-burner"></i>
+                    <span>Karahi</span>
+                </button>
+                <button class="filter-btn" data-category="bbq">
+                    <i class="fa-solid fa-drumstick-bite"></i>
+                    <span>BBQ</span>
+                </button>
+                <button class="filter-btn" data-category="drinks">
+                    <i class="fa-solid fa-glass-water"></i>
+                    <span>Drinks</span>
+                </button>
+            </div>
+
+            <!-- Dishes Grid Container -->
+            <div class="dishes-grid scroll-trigger-up" id="dishes-grid">
+                <!-- JavaScript will dynamically render cards here with smooth entry animations -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Best-Seller Showcase -->
+    <section class="best-seller-section" id="best-seller">
+        <!-- Parallax Background Texture/Overlay -->
+        <div class="best-seller-parallax-bg" id="best-seller-bg"></div>
+        <div class="best-seller-overlay"></div>
+        
+        <div class="container relative-z">
+            <div class="section-header center scroll-trigger-up">
+                <span class="section-tag gold-text">Customer Favorites</span>
+                <h2 class="section-title white-text">The BBQ Best-Seller Spotlight</h2>
+                <div class="gold-separator">
+                    <span></span><i class="fa-solid fa-gem"></i><span></span>
+                </div>
+                <p class="section-subtitle white-opacity-70">
+                    Savor our most-demanded charcoal-grill selections, featuring hand-crafted recipes and master chef recommendations.
+                </p>
+            </div>
+            
+            <div class="spotlight-grid scroll-trigger-up">
+                <!-- Large Spotlight Display (Left Column) -->
+                <div class="spotlight-display" id="spotlight-display-panel">
+                    <div class="spotlight-glow"></div>
+                    <div class="spotlight-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&q=80&w=800" alt="Malai Boti" id="spotlight-active-img" class="spotlight-img">
+                        <span class="spotlight-badge"><i class="fa-solid fa-crown"></i> Best Seller</span>
+                    </div>
+                    <div class="spotlight-info">
+                        <div class="spotlight-header">
+                            <span class="spotlight-cat" id="spotlight-active-cat">Charcoal BBQ</span>
+                            <h3 class="spotlight-title" id="spotlight-active-title">Melt-In-Mouth Malai Boti</h3>
+                        </div>
+                        <div class="spotlight-recommendation">
+                            <div class="recommendation-badge"><i class="fa-solid fa-hat-chef"></i> Chef Recommendation</div>
+                            <p class="recommendation-text" id="spotlight-active-rec">"Melt-in-your-mouth texture. Prepared with fresh double cream, raw papaya, and mild green cardamoms. Pairing recommendation: Garlic Naan & Mint Chutney."</p>
+                        </div>
+                        <p class="spotlight-desc" id="spotlight-active-desc">Boneless chicken cubes slow-marinated in thick curd, heavy dairy cream, white pepper, and mace powder, charcoal-grilled to golden perfection on iron skewers.</p>
+                        <div class="spotlight-footer">
+                            <span class="spotlight-price" id="spotlight-active-price">SAR 48</span>
+                            <button class="btn btn-gold" id="spotlight-order-btn">Add to Experience</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- BBQ Selection Sidebar (Right Column) -->
+                <div class="spotlight-selection">
+                    <h3>Select BBQ Cut</h3>
+                    <div class="spotlight-list">
+                        <div class="spotlight-item active" data-bbq-id="1">
+                            <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&q=80&w=150" alt="Malai Boti">
+                            <div class="item-meta">
+                                <h4>Malai Boti</h4>
+                                <span>SAR 48</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right selection-arrow"></i>
+                        </div>
+                        <div class="spotlight-item" data-bbq-id="2">
+                            <img src="assets/images/chicken tandoori boti.jpeg" alt="Chicken Tikka">
+                            <div class="item-meta">
+                                <h4>Charcoal Chicken Tikka</h4>
+                                <span>SAR 42</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right selection-arrow"></i>
+                        </div>
+                        <div class="spotlight-item" data-bbq-id="3">
+                            <img src="assets/images/rashmi kebab.jpeg" alt="Reshmi Kebab">
+                            <div class="item-meta">
+                                <h4>Silky Reshmi Kebab</h4>
+                                <span>SAR 45</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right selection-arrow"></i>
+                        </div>
+                        <div class="spotlight-item" data-bbq-id="4">
+                            <img src="https://images.unsplash.com/photo-1628294895522-63fc34a83617?auto=format&fit=crop&q=80&w=150" alt="Seekh Kabab">
+                            <div class="item-meta">
+                                <h4>Royal Beef Seekh Kabab</h4>
+                                <span>SAR 52</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right selection-arrow"></i>
+                        </div>
+                        <div class="spotlight-item" data-bbq-id="5">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=150" alt="Bihari Boti">
+                            <div class="item-meta">
+                                <h4>Tender Bihari Boti</h4>
+                                <span>SAR 55</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right selection-arrow"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Feast Callout -->
+    <section class="family-section" id="family-feast">
+        <div class="family-overlay"></div>
+        <div class="container">
+            <div class="family-card scroll-trigger-up">
+                <div class="family-grid">
+                    <div class="family-text">
+                        <span class="family-tag">The Art of Gathering</span>
+                        <h2 class="family-title">Royal Family Platters</h2>
+                        <p class="family-desc">
+                            Designed to be shared, our signature platters unite families and friends around a massive bronze tray overflowing with fragrant mandi rice, assorted grilled kebabs, lamb ribs, and chicken tikkas. Served with traditional sauces, bread, and desserts.
+                        </p>
+                        <div class="family-details">
+                            <div class="detail-item">
+                                <span class="detail-icon"><i class="fa-solid fa-users"></i></span>
+                                <span class="detail-label">Feeds 4 to 8 Guests</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-icon"><i class="fa-solid fa-mortar-pestle"></i></span>
+                                <span class="detail-label">Handcrafted Spices</span>
+                            </div>
+                        </div>
+                        <a href="#reservation" class="btn btn-gold">Reserve Family Table</a>
+                    </div>
+                    <div class="family-visual">
+                        <div class="image-wrapper hover-zoom-box">
+                            <img src="assets/images/bbq_platter.png" alt="Grand Family BBQ Platter" class="family-img">
+                            <div class="img-glow-halo"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header center scroll-trigger-up">
+                <span class="section-tag">Visual Feast</span>
+                <h2 class="section-title">The Culinary Gallery</h2>
+                <div class="gold-separator">
+                    <span></span><i class="fa-solid fa-gem"></i><span></span>
+                </div>
+                <p class="section-subtitle">
+                    Immerse your senses in our gallery of wood-fired grills, slow-cooked delicacies, and the elegant dining ambiance.
+                </p>
+            </div>
+
+            <!-- Gallery Filters -->
+            <div class="gallery-filters scroll-trigger-up">
+                <button class="gallery-filter-btn active" data-gallery-cat="all">All Photos</button>
+                <button class="gallery-filter-btn" data-gallery-cat="bbq">BBQ</button>
+                <button class="gallery-filter-btn" data-gallery-cat="biryani">Biryani</button>
+                <button class="gallery-filter-btn" data-gallery-cat="pulao">Pulao</button>
+                <button class="gallery-filter-btn" data-gallery-cat="interior">Restaurant Interior</button>
+                <button class="gallery-filter-btn" data-gallery-cat="family">Family Dining</button>
+                <button class="gallery-filter-btn" data-gallery-cat="kitchen">Kitchen</button>
+            </div>
+            
+            <!-- Dynamic Masonry Grid -->
+            <div class="gallery-masonry scroll-trigger-up" id="gallery-masonry-grid">
+                <!-- Dynamically loaded in app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Gallery Lightbox -->
+    <div class="gallery-lightbox" id="gallery-lightbox">
+        <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lightbox-btn lightbox-prev" id="lightbox-prev" aria-label="Previous Image"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lightbox-btn lightbox-next" id="lightbox-next" aria-label="Next Image"><i class="fa-solid fa-chevron-right"></i></button>
+        
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img" class="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption">Image Description</div>
+        </div>
+    </div>
+
+    <!-- Interactive Table Reservation Section -->
+    <section class="reservation-section" id="reservation">
+        <div class="container">
+            <div class="reservation-box scroll-trigger-up">
+                <div class="reservation-grid">
+                    <!-- Reservation Form -->
+                    <div class="reservation-form-container">
+                        <div class="section-header">
+                            <span class="section-tag">Reservations</span>
+                            <h2 class="section-title">Secure Your Culinary Journey</h2>
+                            <div class="gold-separator">
+                                <span></span><i class="fa-solid fa-gem"></i><span></span>
+                            </div>
+                        </div>
+                        <form class="booking-form" id="booking-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="booking-name">Full Name</label>
+                                    <input type="text" id="booking-name" required placeholder="Your noble name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-phone">Phone Number</label>
+                                    <input type="tel" id="booking-phone" required placeholder="+966 XX XXX XXXX">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="booking-guests">Number of Guests</label>
+                                    <select id="booking-guests" required>
+                                        <option value="2">2 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                        <option value="6">6 Guests</option>
+                                        <option value="8">8+ Guests (Family Platter Table)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-date">Reservation Date</label>
+                                    <input type="date" id="booking-date" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="booking-time">Preferred Time Slot</label>
+                                    <select id="booking-time" required>
+                                        <option value="13:00">1:00 PM (Lunch)</option>
+                                        <option value="15:00">3:00 PM (Afternoon Feast)</option>
+                                        <option value="19:00">7:00 PM (Sunset Dinner)</option>
+                                        <option value="21:00">9:00 PM (Late Night Dining)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="dining-area">Dining Preference</label>
+                                    <select id="dining-area">
+                                        <option value="royal-hall">Royal Main Hall</option>
+                                        <option value="family-cabin">Family Cabin (Private)</option>
+                                        <option value="outdoor-terrace">Outdoor Terrace</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="special-requests">Special Requests</label>
+                                <textarea id="special-requests" rows="3" placeholder="Allergies, birthday celebration, dietary needs..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-gold btn-block" id="submit-booking">
+                                <span>Complete Reservation</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Dining Experience Info -->
+                    <div class="reservation-info">
+                        <div class="info-card">
+                            <h3>Private Family Cabins</h3>
+                            <p>To respect your privacy and provide the most comfortable experience, we offer beautifully decorated private family dining rooms styled with classic Arabic fabrics and gold trims.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Hours of Operation</h3>
+                            <ul class="hours-list">
+                                <li><span>Saturday - Thursday</span> <span>12:00 PM - 01:00 AM</span></li>
+                                <li><span>Friday</span> <span>01:30 PM - 02:00 AM</span></li>
+                            </ul>
+                        </div>
+                        <div class="info-card contact-info">
+                            <h3>Noble Location</h3>
+                            <p><i class="fa-solid fa-location-dot"></i> Bilalwal House Block 2, Clifton, Karachi, 75600, Pakistan</p>
+                            <p><i class="fa-solid fa-phone"></i> +92 330 6666332</p>
+                            <p><i class="fa-solid fa-envelope"></i> luxury@almuhtaram.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Reviews Section -->
+    <section class="reviews-section id-block-dark" id="reviews">
+        <div class="container">
+            <div class="section-header center scroll-trigger-up">
+                <span class="section-tag gold-text">Patron Voices</span>
+                <h2 class="section-title white-text">Whispers of Satisfaction</h2>
+                <div class="gold-separator">
+                    <span></span><i class="fa-solid fa-gem"></i><span></span>
+                </div>
+                <p class="section-subtitle white-opacity-70">
+                    Discover what gourmet dining critics and local families say about their experiences at Al Muhtaram.
+                </p>
+            </div>
+            
+            <!-- Reviews Carousel Container -->
+            <div class="reviews-carousel-container scroll-trigger-up">
+                <div class="reviews-track-wrapper" id="reviews-track-wrapper">
+                    <div class="reviews-track" id="reviews-track">
+                        <!-- Review Card 1 -->
+                        <div class="review-card">
+                            <div class="review-avatar-wrap">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="Tariq Al-Mansoor" class="review-avatar">
+                                <div class="review-badge-verified"><i class="fa-solid fa-circle-check"></i></div>
+                            </div>
+                            <div class="review-stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"Absolutely the best Mandi I have had in Madinah. The lamb chops are cooked to perfection, super juicy and tender. The private family cabins offer fantastic comfort and discretion."</p>
+                            <div class="review-author">
+                                <h4 class="author-name">Tariq Al-Mansoor</h4>
+                                <span class="author-title">Local Dining Connoisseur</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Review Card 2 -->
+                        <div class="review-card">
+                            <div class="review-avatar-wrap">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="Sarah Chowdhury" class="review-avatar">
+                                <div class="review-badge-verified"><i class="fa-solid fa-circle-check"></i></div>
+                            </div>
+                            <div class="review-stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"The Royal Family Platter was colossal and tasted incredible. Saffron basmati layered with smoked mutton and the finest chicken kebabs. An authentic 5-star experience."</p>
+                            <div class="review-author">
+                                <h4 class="author-name">Sarah Chowdhury</h4>
+                                <span class="author-title">Family Gathering Patron</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Review Card 3 -->
+                        <div class="review-card">
+                            <div class="review-avatar-wrap">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150" alt="Richard Miller" class="review-avatar">
+                                <div class="review-badge-verified"><i class="fa-solid fa-circle-check"></i></div>
+                            </div>
+                            <div class="review-stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p class="review-text">"Remarkable culinary mastery. The Peshawari Chicken Karahi sizzles in its iron wok with fresh ginger juliennes and hot butter. Highly recommend the Wagyu Burger as well!"</p>
+                            <div class="review-author">
+                                <h4 class="author-name">Chef Richard Miller</h4>
+                                <span class="author-title">International Gastronomy Critic</span>
+                            </div>
+                        </div>
+
+                        <!-- Review Card 4 -->
+                        <div class="review-card">
+                            <div class="review-avatar-wrap">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150" alt="Aisha Al-Sayed" class="review-avatar">
+                                <div class="review-badge-verified"><i class="fa-solid fa-circle-check"></i></div>
+                            </div>
+                            <div class="review-stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"The ambiance is mesmerizing, and the barbecue cuts are outstanding. The Peshawari Karahi was spice-balanced, and the service was quick and extremely polite. 10/10 recommendation!"</p>
+                            <div class="review-author">
+                                <h4 class="author-name">Aisha Al-Sayed</h4>
+                                <span class="author-title">Saudi Food Blogger</span>
+                            </div>
+                        </div>
+
+                        <!-- Review Card 5 -->
+                        <div class="review-card">
+                            <div class="review-avatar-wrap">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150" alt="Bilal Ahmed" class="review-avatar">
+                                <div class="review-badge-verified"><i class="fa-solid fa-circle-check"></i></div>
+                            </div>
+                            <div class="review-stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"Malai Boti was melt-in-the-mouth as advertised. Saffron Chai is brews of pure delight. The private family seating are massive and provide perfect privacy. Will return soon."</p>
+                            <div class="review-author">
+                                <h4 class="author-name">Bilal Ahmed</h4>
+                                <span class="author-title">Weekend Family Patron</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <div class="reviews-carousel-controls">
+                    <button class="reviews-control-btn prev" id="reviews-prev" aria-label="Previous Review">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div class="reviews-dots" id="reviews-dots"></div>
+                    <button class="reviews-control-btn next" id="reviews-next" aria-label="Next Review">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header center scroll-trigger-up">
+                <span class="section-tag">Concierge Desk</span>
+                <h2 class="section-title">The Royal Connection</h2>
+                <div class="gold-separator">
+                    <span></span><i class="fa-solid fa-gem"></i><span></span>
+                </div>
+                <p class="section-subtitle">
+                    Get in touch with our operations team for private VIP room bookings, corporate catering, or direct queries.
+                </p>
+            </div>
+            
+            <div class="contact-layout scroll-trigger-up">
+                <!-- Contact Details Column -->
+                <div class="contact-info-column">
+                    <!-- Address & Directions Card -->
+                    <div class="contact-info-card">
+                        <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="card-body">
+                            <h3>Noble Location</h3>
+                            <p>Bilalwal House Block 2, Block 2 Clifton, Karachi, 75600, Pakistan</p>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=24.8135,67.0191" target="_blank" class="btn btn-gold-outline contact-action-btn">
+                                <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Instant Communication Card -->
+                    <div class="contact-info-card">
+                        <div class="card-icon"><i class="fa-solid fa-comments"></i></div>
+                        <div class="card-body">
+                            <h3>Instant Reservation</h3>
+                            <p>For immediate reservations, VIP cabins, or catering events, connect with our hostess desk:</p>
+                            <div class="instant-links">
+                                <a href="tel:+923306666332" class="instant-link-item phone-link">
+                                    <span class="link-icon"><i class="fa-solid fa-phone"></i></span>
+                                    <div class="link-text">
+                                        <span>Direct Hotline (Call)</span>
+                                        <strong>+92 330 6666332</strong>
+                                    </div>
+                                </a>
+                                <a href="https://wa.me/923306666332?text=Hello%20Al%20Muhtaram%20Restaurant,%20I%20would%20like%20to%20inquire%20about%20a%20reservation." target="_blank" class="instant-link-item whatsapp-link">
+                                    <span class="link-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                                    <div class="link-text">
+                                        <span>Order & Chat (WhatsApp)</span>
+                                        <strong>+92 330 6666332</strong>
+                                    </div>
+                                </a>
+                                <a href="mailto:luxury@almuhtaram.com" class="instant-link-item email-link">
+                                    <span class="link-icon"><i class="fa-solid fa-envelope"></i></span>
+                                    <div class="link-text">
+                                        <span>Concierge Email</span>
+                                        <strong>luxury@almuhtaram.com</strong>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Opening Hours Card -->
+                    <div class="contact-info-card">
+                        <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div class="card-body">
+                            <h3>Opening Hours</h3>
+                            <div class="timings-grid">
+                                <div class="timing-row">
+                                    <span class="days">Saturday - Thursday</span>
+                                    <span class="hours">12:00 PM - 01:00 AM</span>
+                                </div>
+                                <div class="timing-row">
+                                    <span class="days">Friday</span>
+                                    <span class="hours">01:30 PM - 02:00 AM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Map Column -->
+                <div class="contact-map-column">
+                    <div class="map-container-wrapper">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=24.8135,67.0191&z=17&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Al Muhtaram Restaurant Location Map"
+                            class="google-map-iframe">
+                        </iframe>
+                        <div class="map-overlay-badge">
+                            <span class="arabic-calligraphy">المحترم</span>
+                            <span>Clifton, Karachi, Pakistan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dish Detail Modal (Pop up when clicking card) -->
+    <div class="modal" id="dish-modal">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-grid">
+                <div class="modal-image-container">
+                    <img src="" alt="" id="modal-dish-img" class="modal-dish-img">
+                    <div class="modal-dish-price" id="modal-dish-price"></div>
+                </div>
+                <div class="modal-details-container">
+                    <div class="modal-category" id="modal-dish-cat">CATEGORY</div>
+                    <h2 class="modal-title" id="modal-dish-title">Dish Title</h2>
+                    <div class="modal-rating">
+                        <span id="modal-dish-stars"></span>
+                        <span class="rating-text" id="modal-dish-rating-val">(4.9)</span>
+                    </div>
+                    
+                    <p class="modal-desc" id="modal-dish-desc">Full description will show here...</p>
+                    
+                    <div class="modal-spec-grid">
+                        <div class="spec-item">
+                            <span class="spec-icon"><i class="fa-regular fa-clock"></i></span>
+                            <div class="spec-text">
+                                <span class="spec-label">Prep Time</span>
+                                <span class="spec-val" id="modal-dish-time">25 Mins</span>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-icon"><i class="fa-solid fa-pepper-hot"></i></span>
+                            <div class="spec-text">
+                                <span class="spec-label">Spice Level</span>
+                                <span class="spec-val" id="modal-dish-spice">Medium</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal-info-block">
+                        <h4>Chef's Culinary Note</h4>
+                        <p id="modal-dish-chef">Crafted strictly according to heritage ratios, garnished with hand-slivered nuts and fresh organic microgreens.</p>
+                    </div>
+
+                    <div class="modal-allergens" id="modal-dish-allergens-wrapper">
+                        <strong>Allergens:</strong> <span id="modal-dish-allergens">Nuts, Dairy</span>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button class="btn btn-gold btn-block" id="modal-order-btn">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Culinary Experience
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Luxury Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Floating Cart Badge Button -->
+    <button class="floating-cart-btn" id="floating-cart-btn" aria-label="Open Cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-badge" id="cart-badge">0</span>
+    </button>
+
+    <!-- Luxury Shopping Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>Your Culinary Cart</h3>
+            <button class="cart-drawer-close" id="cart-drawer-close" aria-label="Close Cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Scrollable List of Cart Items -->
+        <div class="cart-drawer-body">
+            <div class="cart-items-list" id="cart-items-list">
+                <div class="cart-empty-message">
+                    <i class="fa-solid fa-cookie-bite"></i>
+                    <p>Your cart is empty.</p>
+                    <span>Begin your culinary experience by adding items from our menu.</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Checkout Info & Actions -->
+        <div class="cart-drawer-footer" id="cart-drawer-footer">
+            <div class="cart-order-type">
+                <button class="order-type-btn active" id="type-delivery">
+                    <i class="fa-solid fa-truck"></i> Delivery
+                </button>
+                <button class="order-type-btn" id="type-pickup">
+                    <i class="fa-solid fa-store"></i> Pickup
+                </button>
+            </div>
+
+            <!-- Delivery Address Form (Shows only if Delivery is selected) -->
+            <div class="cart-address-wrapper" id="cart-address-wrapper">
+                <label for="cart-address">Delivery Address</label>
+                <textarea id="cart-address" placeholder="Enter your noble address for delivery..." rows="2"></textarea>
+            </div>
+
+            <!-- Cart Price Summary -->
+            <div class="cart-price-summary">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">SAR 0</span>
+                </div>
+                <div class="summary-row" id="delivery-fee-row">
+                    <span>Delivery Fee</span>
+                    <span id="cart-delivery-fee">SAR 15</span>
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-row grand-total">
+                    <span>Total Amount</span>
+                    <span id="cart-grand-total">SAR 0</span>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="cart-action-buttons">
+                <button class="btn btn-whatsapp btn-block" id="whatsapp-checkout-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+                </button>
+                <button class="btn btn-gold btn-block" id="checkout-place-order-btn">
+                    <span>Place Order (Mock)</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- World-Class Luxury Footer -->
+    <footer class="luxury-footer">
+        <div class="container">
+
+            <!-- Gold Divider Line -->
+            <div class="footer-top-divider">
+                <span></span>
+                <i class="fa-solid fa-gem"></i>
+                <span></span>
+            </div>
+
+            <div class="footer-grid">
+
+                <!-- Column 1: Brand & About -->
+                <div class="footer-column footer-about">
+                    <a href="#" class="brand-logo">
+                        <img src="al muhtaram logo.jpeg" alt="Al Muhtaram Logo" class="footer-logo-img">
+                        <div class="logo-text-wrap">
+                            <span class="arabic-calligraphy">المحترم</span>
+                            <span class="logo-text">AL MUHTARAM</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">
+                        A sanctuary of authentic Pakistani, Indian &amp; Arabic cuisine. Crafted with passion, served with heritage, and presented with five-star elegance.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://wa.me/923306666332" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-column footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#"><i class="fa-solid fa-chevron-right"></i>Home</a></li>
+                        <li><a href="#about"><i class="fa-solid fa-chevron-right"></i>Our Story</a></li>
+                        <li><a href="#best-seller"><i class="fa-solid fa-chevron-right"></i>Best Sellers</a></li>
+                        <li><a href="#gallery"><i class="fa-solid fa-chevron-right"></i>Gallery</a></li>
+                        <li><a href="#reservation"><i class="fa-solid fa-chevron-right"></i>Reservations</a></li>
+                        <li><a href="#reviews"><i class="fa-solid fa-chevron-right"></i>Reviews</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i>Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Menu Categories -->
+                <div class="footer-column footer-menu-categories">
+                    <h3>Menu</h3>
+                    <ul>
+                        <li><a href="#signature-dishes"><i class="fa-solid fa-chevron-right"></i>Royal Biryani</a></li>
+                        <li><a href="#signature-dishes"><i class="fa-solid fa-chevron-right"></i>Kabuli Pulao</a></li>
+                        <li><a href="#signature-dishes"><i class="fa-solid fa-chevron-right"></i>Peshawari Handi</a></li>
+                        <li><a href="#signature-dishes"><i class="fa-solid fa-chevron-right"></i>Charcoal BBQ</a></li>
+                        <li><a href="#signature-dishes"><i class="fa-solid fa-chevron-right"></i>Signature Drinks</a></li>
+                        <li><a href="#family-feast"><i class="fa-solid fa-chevron-right"></i>Family Platters</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact Info -->
+                <div class="footer-column footer-contact-info">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-details-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot contact-icon-gold"></i>
+                            <span>Bilalwal House Block 2, Block 2 Clifton, Karachi, 75600, Pakistan</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone contact-icon-gold"></i>
+                            <a href="tel:+923306666332">+92 330 6666332</a>
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-whatsapp contact-icon-gold"></i>
+                            <a href="https://wa.me/923306666332" target="_blank">WhatsApp Chat</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope contact-icon-gold"></i>
+                            <a href="mailto:luxury@almuhtaram.com">luxury@almuhtaram.com</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock contact-icon-gold"></i>
+                            <span>Sat–Thu: 12 PM – 1 AM<br>Fri: 1:30 PM – 2 AM</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 5: Newsletter -->
+                <div class="footer-column footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for exclusive tasting invitations, seasonal menus, and VIP event announcements.</p>
+                    <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); showToast && showToast('Thank you for subscribing!'); this.reset();">
+                        <input type="email" placeholder="Your email address" required aria-label="Newsletter email">
+                        <button type="submit" class="newsletter-submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Footer Bottom Bar -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Al Muhtaram Restaurant &mdash; Crafted for Exceptional Dining Experiences</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <span class="divider-gold">|</span>
+                    <a href="#">Terms of Service</a>
+                    <span class="divider-gold">|</span>
+                    <a href="#">Halal Certified</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Luxury Floating Action Button Menu (Concierge Desk) -->
+    <div class="fab-menu" id="fab-menu">
+        <!-- Child Action Buttons (Expanded state) -->
+        <div class="fab-options">
+            <!-- Order Now -->
+            <button class="fab-option-btn order-now-fab" onclick="triggerOrderNowFab()" aria-label="Order Food Now">
+                <span class="fab-label">Order Now</span>
+                <i class="fa-solid fa-bowl-food"></i>
+            </button>
+            <!-- Reserve Table -->
+            <a href="#reservation" class="fab-option-btn reserve-fab" aria-label="Reserve a Table">
+                <span class="fab-label">Reserve Table</span>
+                <i class="fa-solid fa-chair"></i>
+            </a>
+            <!-- One-Click Call -->
+            <a href="tel:+923306666332" class="fab-option-btn call-fab" aria-label="Call Hostess">
+                <span class="fab-label">Call Us</span>
+                <i class="fa-solid fa-phone"></i>
+            </a>
+            <!-- One-Click WhatsApp -->
+            <a href="https://wa.me/923306666332?text=Hello%20Al%20Muhtaram%20Restaurant,%20I%20would%20like%20to%20inquire%20about%20a%20booking." target="_blank" class="fab-option-btn whatsapp-fab" aria-label="WhatsApp Hostess">
+                <span class="fab-label">WhatsApp</span>
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+        
+        <!-- Main Trigger Button -->
+        <button class="fab-trigger-btn" id="fab-trigger" aria-label="Toggle Concierge Menu">
+            <i class="fa-solid fa-headset trigger-icon-active"></i>
+            <i class="fa-solid fa-xmark trigger-icon-close"></i>
+        </button>
+    </div>
+
+    <!-- Core Logic JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
